@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.calculator-container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.input-wrapper { /* Контейнер для поля ввода и инструкции */
+    position: relative;
+    display: inline-block; /* Чтобы контейнер был по ширине поля ввода */
+    margin-bottom: 10px; /* Отступ под контейнер */
+}
+
+input[type="text"] {
+    width: 250px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.example-text {
+    position: absolute; /* Абсолютное позиционирование относительно .input-wrapper */
+    top: 100%; /* Размещаем сразу под полем ввода */
+    left: 0;    /* Выравнивание по левому краю поля ввода */
+    font-size: 12px;
+    color: #666;
+    padding-left: 10px; /* Небольшой отступ слева */
+    transform: translateY(2px); /* Небольшой отступ снизу от поля */
+    white-space: nowrap; /* Предотвращает перенос на новую строку, если текст длинный */
+    pointer-events: none; /* Позволяет кликать "сквозь" текст, если он перекрывает что-то */
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+#result {
+    margin-top: 15px; /* Отступ сверху от кнопок */
+    font-size: 18px;
+    font-weight: bold;
+}
